@@ -24,7 +24,7 @@ An interactive Excel dashboard that analyzes property sales to help a **marketin
 | Total revenue | $54.3M |
 | Average price | $291K |
 | Average price per sq ft | $295 |
-| Website share of revenue | 53% |
+| Website's share of revenue | 53% |
 
 The dashboard has **five KPI tiles**, **five charts** and **four slicers** (Year, Type of property, Purpose, Lead source). Clicking a slicer updates every chart and KPI at once.
 
